@@ -1102,3 +1102,6 @@ window.DSX_I18N["pt-BR"] = {
 "x86-64 with SSE2": "x86-64 com SSE2",
 "كل ما يوصف هنا هو البناء الذي يأتي باسم": "Tudo o que está descrito aqui é a compilação que sai como"
 };
+
+DSX_PT["Model levels"]="Níveis de modelo";
+DSX_PT["Classes in Infinity"]="Classes no Infinity";

@@ -1102,3 +1102,6 @@ window.DSX_I18N["zh-CN"] = {
 "x86-64 with SSE2": "支持 SSE2 的 x86-64",
 "كل ما يوصف هنا هو البناء الذي يأتي باسم": "此处描述的全部内容就是随以下版本发布的构建："
 };
+
+DSX_ZH["Model levels"]="模型级别";
+DSX_ZH["Classes in Infinity"]="Infinity 中的类";

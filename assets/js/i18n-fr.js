@@ -933,3 +933,6 @@ window.DSX_I18N["fr"] = {
 "whole interface": "toute l'interface",
 "x86-64 with SSE2": "x86-64 avec SSE2"
 };
+
+DSX_FR["Model levels"]="Niveaux de modèle";
+DSX_FR["Classes in Infinity"]="Classes dans Infinity";

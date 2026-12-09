@@ -648,3 +648,6 @@ window.DSX_AR = {
 };
 window.DSX_I18N = window.DSX_I18N || {};
 window.DSX_I18N["ar"] = window.DSX_AR;
+
+DSX_AR["Model levels"]="مستويات النموذج";
+DSX_AR["Classes in Infinity"]="الأصناف في Infinity";
